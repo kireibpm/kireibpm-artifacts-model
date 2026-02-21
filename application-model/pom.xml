@@ -87,7 +87,7 @@
               <schemaSourceExcludeFilters>
                 <filter implementation="org.codehaus.mojo.jaxb2.shared.filters.pattern.PatternFileFilter">
                   <patterns>
-                    <pattern>org.bonitasoft.engine.business.application.xml.*Builder.java</pattern>
+                    <pattern>org.kireibpm.engine.business.application.xml.*Builder.java</pattern>
                   </patterns>
                 </filter>
               </schemaSourceExcludeFilters>

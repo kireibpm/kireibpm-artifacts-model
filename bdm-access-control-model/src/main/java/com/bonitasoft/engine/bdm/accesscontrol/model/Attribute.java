@@ -18,7 +18,7 @@ import javax.xml.bind.annotation.XmlAccessorType;
 import javax.xml.bind.annotation.XmlAttribute;
 import javax.xml.bind.annotation.XmlElement;
 
-import org.bonitasoft.engine.bdm.model.NamedElement;
+import org.kireibpm.engine.bdm.model.NamedElement;
 
 @XmlAccessorType(XmlAccessType.FIELD)
 public class Attribute implements NamedElement {

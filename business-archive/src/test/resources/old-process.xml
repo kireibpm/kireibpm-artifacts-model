@@ -60,7 +60,7 @@
         <dataDefinitions/>
         <operations/>
         <boundaryEvents/>
-        <userFilter name="test" userFilterId="org.bonitasoft.engine.filter.user.testFilter" version="1.0">
+        <userFilter name="test" userFilterId="org.kireibpm.engine.filter.user.testFilter" version="1.0">
           <inputs>
             <input name="userId">
               <expression expressionType="TYPE_CONSTANT" name="3" returnType="java.lang.Long">

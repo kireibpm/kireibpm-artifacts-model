@@ -75,7 +75,7 @@
             <businessDataDefinitions />
             <operations />
             <boundaryEvents />
-            <userFilter id="_6244549942592529628" name="myUserFilter" userFilterId="org.bonitasoft.test.user.filter" version="1.0.0">
+            <userFilter id="_6244549942592529628" name="myUserFilter" userFilterId="org.kireibpm.test.user.filter" version="1.0.0">
                 <inputs />
             </userFilter>
             <context />

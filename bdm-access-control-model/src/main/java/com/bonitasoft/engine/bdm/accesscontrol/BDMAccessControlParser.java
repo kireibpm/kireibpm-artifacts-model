@@ -19,8 +19,8 @@ import java.util.Optional;
 import javax.xml.bind.JAXBContext;
 import javax.xml.bind.JAXBException;
 
-import org.bonitasoft.engine.xml.parser.AbstractParser;
 import org.glassfish.hk2.osgiresourcelocator.ResourceFinder;
+import org.kireibpm.engine.xml.parser.AbstractParser;
 
 import com.bonitasoft.engine.bdm.accesscontrol.model.BusinessObjectAccessControlModel;
 

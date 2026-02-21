@@ -24,7 +24,7 @@ import javax.xml.bind.annotation.XmlElement;
 import javax.xml.bind.annotation.XmlElementWrapper;
 import javax.xml.bind.annotation.XmlType;
 
-import org.bonitasoft.engine.bdm.model.NamedElement;
+import org.kireibpm.engine.bdm.model.NamedElement;
 
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(propOrder = { "name", "usingDynamicProfiles", "description", "condition", "staticProfiles", "dynamicProfiles",
