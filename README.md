@@ -30,6 +30,23 @@ This repository contains the different modules that define the Bonita Runtime mo
 
 * Build it using maven `./mvnw clean verify`
 
+## GitHub Packages (temporary shared repository)
+
+Until we publish releases to Maven Central under `org.kireibpm.engine`, we can publish and consume artifacts from GitHub Packages.
+
+* Repository URL: `https://maven.pkg.github.com/kireibpm/kireibpm-artifacts-model`
+
+### Consume
+
+GitHub Packages typically requires authentication.
+
+* Maven: configure a `<server>` entry (token with `read:packages`) in `~/.m2/settings.xml`.
+* Gradle: add a `maven { url "https://maven.pkg.github.com/kireibpm/kireibpm-artifacts-model" credentials { ... } }` repository.
+
+### Publish
+
+Use the workflow `Publish (GitHub Packages)` and pass a ref like `release/1.0.0`.
+
 ## Contribute
 
 ### Report issues
