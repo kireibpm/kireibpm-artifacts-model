@@ -1,12 +1,10 @@
-# Bonita Runtime Model
+# KireiBPM Runtime Model
 
-[![Build](https://github.com/bonitasoft/bonita-artifacts-model/workflows/Build/badge.svg)](https://github.com/bonitasoft/bonita-artifacts-model/actions/workflows/build.yml)
-[![Sonarcloud Status](https://sonarcloud.io/api/project_badges/measure?project=bonitasoft_bonita-artifacts-model&metric=alert_status)](https://sonarcloud.io/dashboard?id=bonitasoft_bonita-artifacts-model)
-[![GitHub release](https://img.shields.io/github/v/release/bonitasoft/bonita-artifacts-model?color=blue&label=Release)](https://github.com/bonitasoft/bonita-artifacts-model/releases)
-[![Maven Central](https://img.shields.io/maven-central/v/org.bonitasoft.engine/bonita-process-definition-model.svg?label=Maven%20Central&color=orange&logo=apachemaven)](https://central.sonatype.com/artifact/org.bonitasoft.engine/bonita-process-definition-model/)
+[![Build](https://github.com/kireibpm/kireibpm-artifacts-model/actions/workflows/build.yml/badge.svg)](https://github.com/kireibpm/kireibpm-artifacts-model/actions/workflows/build.yml)
+[![GitHub release](https://img.shields.io/github/v/release/kireibpm/kireibpm-artifacts-model?color=blue&label=Release)](https://github.com/kireibpm/kireibpm-artifacts-model/releases)
 [![License: LGPL v2.1](https://img.shields.io/badge/License-LGPL%20v2.1-yellow.svg)](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.en.html)
 
-This repository contains the different modules that define the Bonita Runtime model. Which are:
+This repository contains the different modules that define the KireiBPM runtime model. Which are:
 
 * `bonita-application-model`
 * `bonita-bdm-access-control-model`
@@ -51,7 +49,7 @@ Use the workflow `Publish (GitHub Packages)` and pass a ref like `release/1.0.0`
 
 ### Report issues
 
-If you want to report an issue or a bug use our [official bugtracker](https://bonita.atlassian.net/projects/BBPMC).
+If you want to report an issue or a bug use GitHub Issues: https://github.com/kireibpm/kireibpm-artifacts-model/issues
 
 ### How to contribute
 
@@ -75,4 +73,4 @@ To release a new version, maintainers may use the Release and Publication GitHub
 
 
 [java]: https://adoptium.net/temurin/releases/?version=11
-[documentation]: https://documentation.bonitasoft.com
+[documentation]: https://kireibpm.org

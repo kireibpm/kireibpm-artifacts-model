@@ -5,9 +5,9 @@
   <artifactId>bonita-artifacts-model-parent</artifactId>
   <version>1.0.0</version>
   <packaging>pom</packaging>
-  <name>Bonita Artifacts Model Aggregator</name>
-  <description>This module is the aggregator module</description>
-  <url>https://www.bonitasoft.com</url>
+  <name>KireiBPM Artifacts Model Aggregator</name>
+  <description>Aggregator module for the KireiBPM runtime model artifacts</description>
+  <url>https://kireibpm.org</url>
   <licenses>
     <license>
       <name>LGPL-v2.1</name>
@@ -16,11 +16,11 @@
   </licenses>
   <developers>
     <developer>
-      <id>bonitasoft</id>
-      <name>Bonitasoft</name>
-      <email>rd.user@bonitasoft.com</email>
-      <organization>Bonitasoft</organization>
-      <organizationUrl>https://www.bonitasoft.com</organizationUrl>
+      <id>kireibpm</id>
+      <name>KireiBPM</name>
+      <email>contact@kireibpm.org</email>
+      <organization>KireiBPM</organization>
+      <organizationUrl>https://kireibpm.org</organizationUrl>
     </developer>
   </developers>
   <modules>
@@ -38,11 +38,15 @@
     <module>connector-model</module>
   </modules>
   <scm child.scm.connection.inherit.append.path="false" child.scm.developerConnection.inherit.append.path="false" child.scm.url.inherit.append.path="false">
-    <connection>scm:git:git@github.com:bonitasoft/bonita-artifacts-model.git</connection>
-    <developerConnection>scm:git:git@github.com:bonitasoft/bonita-artifacts-model.git</developerConnection>
+    <connection>scm:git:https://github.com/kireibpm/kireibpm-artifacts-model.git</connection>
+    <developerConnection>scm:git:ssh://git@github.com/kireibpm/kireibpm-artifacts-model.git</developerConnection>
     <tag>HEAD</tag>
-    <url>https://github.com/bonitasoft/bonita-artifacts-model</url>
+    <url>https://github.com/kireibpm/kireibpm-artifacts-model</url>
   </scm>
+  <issueManagement>
+    <system>GitHub</system>
+    <url>https://github.com/kireibpm/kireibpm-artifacts-model/issues</url>
+  </issueManagement>
   <distributionManagement>
     <repository>
       <id>ossrh</id>
@@ -93,9 +97,9 @@
     <eclipse.importorder.file>${maven.multiModuleProjectDirectory}/eclipse.importorder</eclipse.importorder.file>
     <header.file>${maven.multiModuleProjectDirectory}/header.txt</header.file>
     <!-- Sonar -->
-    <sonar.projectKey>${sonar.organization}_bonita-artifacts-model</sonar.projectKey>
+    <sonar.projectKey>${sonar.organization}_kireibpm-artifacts-model</sonar.projectKey>
     <sonar.moduleKey>${project.groupId}:${project.artifactId}</sonar.moduleKey>
-    <sonar.organization>bonitasoft</sonar.organization>
+    <sonar.organization>kireibpm</sonar.organization>
     <sonar.host.url>https://sonarcloud.io</sonar.host.url>
     <sonar.coverage.jacoco.xmlReportPaths>${project.basedir}/../coverage-report/target/site/jacoco-aggregate/jacoco.xml,
 			${project.basedir}/coverage-report/target/site/jacoco-aggregate/jacoco.xml</sonar.coverage.jacoco.xmlReportPaths>
