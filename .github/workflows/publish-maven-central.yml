@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: 'Tag to publish'
+        description: 'Git ref to publish (tag/branch/SHA)'
         type: string
         required: true
         default: 'x.y.z'
