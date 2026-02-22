@@ -60,10 +60,17 @@ public class FormMappingModelMarshaller {
         return unmarshallXMLtoObject(model);
     }
 
+    private Schema getSchema() throws JAXBException, SAXException {
+        if (xsdUrl == null) {
+            throw new JAXBException("Could not find XSD resource on the classpath: " + XSD_MODEL);
+        }
+        final SchemaFactory schemaFactory = SchemaFactory.newInstance(XMLConstants.W3C_XML_SCHEMA_NS_URI);
+        return schemaFactory.newSchema(xsdUrl);
+    }
+
     private byte[] marshallObjectToXML(final Object model)
             throws JAXBException, IOException, SAXException {
-        final SchemaFactory sf = SchemaFactory.newInstance(XMLConstants.W3C_XML_SCHEMA_NS_URI);
-        final Schema schema = sf.newSchema(xsdUrl);
+        final Schema schema = getSchema();
         try (var baos = new ByteArrayOutputStream()) {
             final JAXBContext contextObj = JAXBContext.newInstance(model.getClass());
             final Marshaller m = contextObj.createMarshaller();
@@ -80,8 +87,7 @@ public class FormMappingModelMarshaller {
         if (xmlObject == null) {
             return null;
         }
-        final SchemaFactory sf = SchemaFactory.newInstance(XMLConstants.W3C_XML_SCHEMA_NS_URI);
-        final Schema schema = sf.newSchema(xsdUrl);
+        final Schema schema = getSchema();
         final JAXBContext contextObj = JAXBContext.newInstance(FormMappingModel.class);
         final Unmarshaller um = contextObj.createUnmarshaller();
         um.setSchema(schema);
