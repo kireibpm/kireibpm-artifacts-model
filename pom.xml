@@ -454,6 +454,9 @@
     <!-- Deployment profile (required so these plugins are only used when deploying) -->
     <profile>
       <id>release</id>
+      <properties>
+        <maven.deploy.skip>false</maven.deploy.skip>
+      </properties>
       <build>
         <plugins>
           <!-- GPG plugin -->
